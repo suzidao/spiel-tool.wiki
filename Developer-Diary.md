@@ -80,7 +80,7 @@ Given that the list of games grows ever longer by the day, scrolling down the ta
 
 Another fun feature of NextJS are these intercepting routes which can be used for modals (aka lightbox, pop-up, or dialog) that have their own routes, but also can point you to the route they "intercept". I am probably not explaining it very well, so [here is the YouTube video](https://www.youtube.com/watch?v=lHN910AA3RU) from which I learned how to do them. The thought behind implementing these was so that each game can have a detailed view of information that isn't included in the table, because they're not data points that need to be filtered or sorted. I also need a place for future features (e.g. comments, rankings) to land. And also they're just cool.
 
-![image](https://github.com/user-attachments/assets/15c61de6-36ce-4a9f-ad63-0fa3fda78b83 | width=400)
+![image](https://github.com/user-attachments/assets/15c61de6-36ce-4a9f-ad63-0fa3fda78b83.png | width=400)
 
 An unrelated snag that had me chasing my own ass for HOURS (figuratively) was mixing up `objectid` with `itemid` from the BGG data, which are _two different properties_. There is also a `versionid` which means a separate, third thing, as well as a `previewid` that is also different, AND just a plain `id` nested somewhere about 3 levels deep. If you ever needed to know what a consistently active database looks like when it was coded at the turn of the century, look no further than BoardGameGeek's.
 
