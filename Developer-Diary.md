@@ -1,5 +1,3 @@
-## Thursday, August 8, 2024
-
 I have been working on this project for about a month, and have crammed enough new knowledge into my brain that I am at risk of immediately forgetting most of it as I learn more things to make it work, so I'll be putting it all in here.
 
 
